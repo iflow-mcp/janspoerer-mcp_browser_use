@@ -1,5 +1,5 @@
 [project]
-name = "mcp_browser_use"
+name = "iflow-mcp_janspoerer-mcp_browser_use"
 version = "0.1.0"
 dependencies = [
   "annotated-types>=0.7.0",
@@ -20,6 +20,9 @@ dependencies = [
   "Pillow>=10.0.0",
 ]
 
+[project.scripts]
+mcp_browser_use = "mcp_browser_use.__main__:main"
+
 [project.optional-dependencies]
 test = [
     "pytest", # We DO NOT want to use pytest-asyncio.
@@ -29,7 +32,7 @@ test = [
 ]
 
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=61.0", "wheel", "setuptools_scm"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]

@@ -1337,5 +1337,11 @@ async def mcp_browser_use__extract_elements(
 #endregion
 
 
-if __name__ == "__main__":
+
+
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
